@@ -81,7 +81,7 @@
     "@types/jest": "catalog:",
     "@types/node": "catalog:",
     "@types/passport": "^1.0.17",
-    "@types/passport-jwt": "^4.0.1",
+    "@types/passport-jwt": "^4.0.2",
     "@types/passport-strategy": "^0.2.38",
     "@types/supertest": "catalog:",
     "@typescript-eslint/eslint-plugin": "catalog:",
